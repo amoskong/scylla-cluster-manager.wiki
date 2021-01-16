@@ -11,3 +11,5 @@ Welcome to the scylla-cluster-manager wiki!
 - Repair (nodetool / api)
 - Upgrade / Rollback
 - Monitor
+
+a simple installer?  or a full-on management/operation system?
